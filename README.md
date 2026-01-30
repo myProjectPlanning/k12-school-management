@@ -5,8 +5,7 @@ This directory contains the extracted Epic → Story → Task planning hierarchy
 ## Structure
 
 ```
-planning/
-├── epics/                    # 5 Epics (value-driven capabilities)
+epics/                        # 5 Epics (value-driven capabilities)
 │   ├── epic-01-school-communication.md
 │   ├── epic-02-notification-system.md
 │   ├── epic-03-student-administration.md
@@ -44,7 +43,7 @@ planning/
 │   │   └── story-02/ (5 tasks: backend x3, database x1, frontend x1)
 │   └── epic-05/
 │       └── story-01/ (4 tasks: backend x2, database x1, infra x1)
-└── _meta/                     # Metadata and analysis
+_meta/                        # Metadata and analysis
     ├── run-log.md             # Extraction execution summary
     ├── dependency-map.md      # Epic/Story/Task dependencies
     ├── capability-map.md      # Discovered capabilities mapping
